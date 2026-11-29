@@ -1,15 +1,30 @@
-ROBERT JENKINS GROWTH STUDIO — COMPLETION NOTE
+﻿ROBERT JENKINS GROWTH STUDIO - COMPLETION NOTE
+Date: 29 November 2026
 
-Implementation included:
-- Responsive React/Vite landing page using the supplied brand assets and content.
-- Semantic header, navigation, main sections, registration form and footer.
-- Mobile navigation toggle with keyboard-accessible button state.
-- Controlled registration form with name, email, organisation and consent validation.
-- Accessible error descriptions and live submission feedback.
-- POST integration with the supplied local Python registration API.
-- CSS Modules and mobile-first responsive layouts.
+PROJECT LINKS
+GitHub: https://github.com/madesh-zre/robert-jenkins-growth-studio
+Live website: https://robert-jenkins-growth-studio-d7n8dh4ct-madesh4.vercel.app/
 
-Important deployment limitation:
-The supplied registration API binds to 127.0.0.1 and stores enquiries locally. It is not a production service. Public visitors cannot submit to the developer's localhost. The live preview is for visual review unless a hosted API is separately supplied.
+IMPLEMENTATION
+- Responsive React and Vite landing page.
+- Header and responsive navigation.
+- Hero section with supplied brand artwork.
+- Approach and Audience sections.
+- Registration form with validation and consent.
+- Footer and supplied brand assets.
+- CSS Modules and responsive layouts.
 
-Before final submission, add actual GitHub and deployment URLs, complete QA_TEST_CASES.csv using genuine browser/API results, attach responsive screenshots, and record the measured Lighthouse score. No test results or performance score are claimed by this note.
+VERIFIED TESTS
+- Production build: PASSED.
+- Local registration API health endpoint: PASSED.
+- Valid local registration submission: PASSED.
+- Local form displayed: "Thanks - your interest has been recorded."
+
+DEPLOYMENT LIMITATION
+The supplied Python registration API runs locally at 127.0.0.1:8765 and stores registrations in a local JSONL file. It is not hosted in production. The deployed website is available for visual review, but public visitors cannot submit registrations to the developer's local computer.
+
+OUTSTANDING QA
+Responsive viewport checks, Firefox testing, accessibility checks, console checks and Lighthouse measurement must be completed and recorded using genuine results. No unmeasured performance score is claimed.
+
+SECURITY
+Do not upload or share registrations.jsonl. It may contain personal information.
