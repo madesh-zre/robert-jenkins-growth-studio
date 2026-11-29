@@ -1,0 +1,15 @@
+ROBERT JENKINS GROWTH STUDIO — COMPLETION NOTE
+
+Implementation included:
+- Responsive React/Vite landing page using the supplied brand assets and content.
+- Semantic header, navigation, main sections, registration form and footer.
+- Mobile navigation toggle with keyboard-accessible button state.
+- Controlled registration form with name, email, organisation and consent validation.
+- Accessible error descriptions and live submission feedback.
+- POST integration with the supplied local Python registration API.
+- CSS Modules and mobile-first responsive layouts.
+
+Important deployment limitation:
+The supplied registration API binds to 127.0.0.1 and stores enquiries locally. It is not a production service. Public visitors cannot submit to the developer's localhost. The live preview is for visual review unless a hosted API is separately supplied.
+
+Before final submission, add actual GitHub and deployment URLs, complete QA_TEST_CASES.csv using genuine browser/API results, attach responsive screenshots, and record the measured Lighthouse score. No test results or performance score are claimed by this note.

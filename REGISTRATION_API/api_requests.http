@@ -1,0 +1,7 @@
+GET http://127.0.0.1:8765/api/health
+
+###
+POST http://127.0.0.1:8765/api/register
+Content-Type: application/json
+
+{"name":"Taylor Morgan","email":"taylor@example.org","organisation":"Evergreen Studio","consent":true}

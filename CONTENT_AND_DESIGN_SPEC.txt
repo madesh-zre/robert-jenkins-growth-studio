@@ -1,0 +1,37 @@
+ROBERT JENKINS GROWTH STUDIO | LANDING PAGE SPECIFICATION
+
+Audience: independent professionals, new founders and small teams seeking structured business growth.
+Voice: clear, pragmatic, optimistic; avoid unsupported guarantees.
+
+Brand colors: Ink #172D37; Deep ink #10252D; Action teal #117F77; Pale mint #DBF4E8; Warm ivory #F9F7F2; Warm accent #F5C86D; Secondary text #52656B.
+Typography: Arial/system sans-serif. Desktop headings 56–58 px; mobile 32 px; body 16–21 px. Use rem relative units in implementation. Do not use inline styles.
+Layout: Desktop reference 1440px; mobile reference 390px. Main page max-width 1256px, email-style product cards are not required. Desktop hero two-column, mobile stacked; no horizontal overflow at 320px. Tap targets at least 44x44px, keyboard navigation and visible focus indicators.
+
+Required full copy:
+Header: Robert Jenkins Growth Studio
+Nav labels: Approach | Who it helps | Join the studio
+Hero eyebrow: BUILD A CLEARER NEXT CHAPTER
+Hero heading: Practical growth. Real momentum.
+Hero body: A focused learning experience for people ready to turn good ideas into repeatable progress.
+Hero CTA: Join the studio (scroll to registration)
+Hero secondary: Free introductory session · No commitment
+Approach eyebrow: THE APPROACH
+Approach heading: A practical framework for what comes next
+Card 1: Find your focus — Replace scattered priorities with a clear starting point.
+Card 2: Build momentum — Work in small, consistent steps with measurable progress.
+Card 3: Learn together — Get thoughtful feedback and a supportive peer network.
+Audience eyebrow: WHO IT HELPS
+Audience heading: For ambitious builders and independent teams
+Audience body: Early-stage founders · Freelancers · Small business teams
+Registration eyebrow: SAVE YOUR PLACE
+Registration heading: Join the next growth studio introduction
+Form fields: Full name (required, 2–80 chars); Email (required, format check); Organisation (optional, max 100 chars); Consent checkbox (required, unchecked initially).
+Submit button: Register interest
+Success: Thanks — your interest has been recorded.
+Error: We couldn't submit your request. Please try again.
+No login/account confirmation is implied; local API stores registration enquiries only.
+Footer: © 2026 Robert Jenkins Growth Studio | Privacy | Contact
+Links: Approach -> #approach; Who it helps -> #audience; Join the studio -> #register; Privacy -> #privacy; Contact -> mailto:hello@robertjenkins.example (example address, not an active mailbox).
+
+Responsive behavior: 320, 390, 768, 1440px. On small screens stack cards and registration, collapse nav into accessible menu toggle, no fixed-width overflow. Design references are PNG/SVG, not native Figma.
+Test: Chrome and Firefox if available; record only actual results. Lighthouse Performance target >90, verify actual score in deployed build.
