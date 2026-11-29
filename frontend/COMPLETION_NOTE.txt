@@ -28,3 +28,6 @@ Responsive viewport checks, Firefox testing, accessibility checks, console check
 
 SECURITY
 Do not upload or share registrations.jsonl. It may contain personal information.
+
+LIGHTHOUSE PERFORMANCE
+Mobile Lighthouse Performance score: 92/100 (reported by user, 29 November 2026).
