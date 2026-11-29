@@ -1,0 +1,16 @@
+﻿ROBERT JENKINS GROWTH STUDIO - FINAL SUBMISSION
+
+GitHub Repository:
+https://github.com/madesh-zre/robert-jenkins-growth-studio
+
+Live Website:
+https://robert-jenkins-growth-studio-d7n8dh4ct-madesh4.vercel.app/
+
+Lighthouse Mobile Performance:
+92/100
+
+Project:
+Responsive React and Vite landing page.
+
+Registration API:
+Local testing completed successfully. The supplied API is not hosted in production.
